@@ -24,7 +24,7 @@ jobs:
         fetch-depth: 0 # the age of go.mod comes from its last commit
 
     - name: Setup go
-      uses: actions/setup-go@b7ad1dad31e06c5925ef5d2fc7ad053ef454303e # v7.0.0
+      uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
       with:
         go-version-file: "go.mod"
         check-latest: true
@@ -44,7 +44,7 @@ jobs:
 
     - name: Add Updates Comment
       if: github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository
-      uses: marocchino/sticky-pull-request-comment@5770ad5eb8f42dd2c4f34da00c94c5381e49af88 # v3.0.5
+      uses: marocchino/sticky-pull-request-comment@ce9fea08e4be7d9049893dc16adce10d344b6b2c # v4.0.0
       with:
         header: updates
         recreate: true
